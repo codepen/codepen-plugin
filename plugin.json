@@ -1,6 +1,6 @@
 {
   "name": "codepen",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Create, change, build, preview and deploy CodePen Pens from ChatGPT and Codex, with skills for making a Pen, fixing a build and choosing Blocks.",
   "author": {
     "name": "CodePen",
@@ -42,8 +42,8 @@
           "Add Sass and TypeScript to this Pen and rewrite the styles with nesting."
         ],
         "brandColor": "#47cf73",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "composerIcon": "./.claude-plugin/icon.png",
+        "logo": "./.claude-plugin/icon.png"
       }
     }
   }

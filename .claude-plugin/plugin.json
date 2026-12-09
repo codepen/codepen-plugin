@@ -1,7 +1,7 @@
 {
   "name": "codepen",
   "displayName": "CodePen",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Create, change, build, preview and deploy CodePen Pens from Claude, with skills for making a Pen, fixing a build and choosing Blocks.",
   "author": {
     "name": "CodePen",
@@ -20,7 +20,7 @@
     "javascript",
     "mcp"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://blog.codepen.io/docs/mcp/",
   "supportUrl": "https://codepen.io/support",
   "privacyPolicyUrl": "https://blog.codepen.io/documentation/privacy-policy/",

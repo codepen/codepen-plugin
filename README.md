@@ -59,7 +59,7 @@ hosted Claude and ChatGPT, and the key variants.
   (`type: streamable-http`). Both vendors' files are here because OpenAI's
   conversion of a Claude plugin drops `.mcp.json`.
 - `skills/*/SKILL.md`: the shared skills.
-- `assets/`: the icon.
+- `.claude-plugin/icon.png`: the icon, where the Claude directory looks for it; OpenAI's manifest points at the same file.
 
 ## Release checklist
 
