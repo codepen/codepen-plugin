@@ -1,8 +1,21 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
     "codepen": {
       "type": "streamable-http",
-      "url": "https://mcp.codepen.io/mcp"
+      "url": "https://mcp.codepen.io/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://codepen.io/oauth/authorize",
+            "tokenUrl": "https://codepen.io/oauth/token",
+            "client": {
+              "mode": "cimd"
+            }
+          }
+        }
+      }
     }
   }
 }
