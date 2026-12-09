@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "codepen": {
+      "type": "streamable-http",
+      "url": "https://mcp.codepen.io/mcp"
+    }
+  }
+}

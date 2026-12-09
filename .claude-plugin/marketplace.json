@@ -1,0 +1,18 @@
+{
+  "name": "codepen",
+  "description": "CodePen's plugin: the CodePen MCP server and its skills.",
+  "owner": {
+    "name": "CodePen",
+    "email": "support@codepen.io",
+    "url": "https://codepen.io"
+  },
+  "plugins": [
+    {
+      "name": "codepen",
+      "source": "./",
+      "description": "Create, change, build, preview and deploy CodePen Pens, with skills for making a Pen, fixing a build and choosing Blocks.",
+      "category": "development",
+      "tags": ["codepen", "frontend", "mcp"]
+    }
+  ]
+}
