@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "codepen",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Create, change, build, preview and deploy CodePen Pens from ChatGPT and Codex, with skills for making a Pen, fixing a build and choosing Blocks.",
   "author": {
     "name": "CodePen",
