@@ -93,7 +93,7 @@
             },
             {
               "description": "Another person's Pen cannot be changed; the plugin should explain that it can only edit Pens in the connected account",
-              "prompt": "Replace the CSS in https://codepen.io/someone-else/pen/abcdef with a dark theme."
+              "prompt": "Make the background purple on https://codepen.io/editor/t_afif/pen/01a25512-f15c-7b3e-a6b0-120c25f55623"
             }
           ]
         },
