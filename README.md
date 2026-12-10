@@ -1,7 +1,7 @@
 # CodePen plugin
 
-CodePen is a place to build and host websites. Each one is a Pen: create,
-preview and deploy it.
+CodePen is a service to build & host websites. Each is a Pen: create, update,
+preview & deploy them.
 
 The CodePen plugin connects Claude (Claude Code, claude.ai, Cowork), ChatGPT
 and Codex to the [CodePen MCP server](https://mcp.codepen.io/mcp) and
