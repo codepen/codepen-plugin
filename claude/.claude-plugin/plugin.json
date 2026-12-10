@@ -1,8 +1,8 @@
 {
   "name": "codepen",
   "displayName": "CodePen",
-  "version": "0.3.0",
-  "description": "Create, change, build, preview and deploy CodePen Pens from Claude, with skills for making a Pen, fixing a build and choosing Blocks.",
+  "version": "0.3.2",
+  "description": "CodePen is a service to build & host websites. Each is a Pen: create, update, preview & deploy them. This plugin connects Claude to CodePen, with skills for making a Pen, fixing a build and choosing Blocks.",
   "author": {
     "name": "CodePen",
     "email": "support@codepen.io",

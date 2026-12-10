@@ -10,7 +10,7 @@
     {
       "name": "codepen",
       "source": "./claude",
-      "description": "Create, change, build, preview and deploy CodePen Pens, with skills for making a Pen, fixing a build and choosing Blocks.",
+      "description": "CodePen is a service to build & host websites. Each is a Pen: create, update, preview & deploy them. This plugin connects your AI app to CodePen, with skills for making a Pen, fixing a build and choosing Blocks.",
       "category": "development",
       "tags": [
         "codepen",

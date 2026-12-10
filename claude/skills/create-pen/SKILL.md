@@ -5,7 +5,7 @@ description: Turn an idea into a working CodePen Pen with the CodePen MCP server
 
 # Create a Pen
 
-A Pen is a frontend web project with files and assets for one or more pages.
+A Pen is a website on CodePen, with files and assets for one or more pages.
 Saved versions capture its files. Blocks process the source files into a build
 output: the compiled HTML, CSS, JavaScript and assets served by previews and
 deployments.
