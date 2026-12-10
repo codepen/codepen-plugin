@@ -6,10 +6,7 @@ teaches them how to work with Pens through three skills: `create-pen`,
 `fix-build` and `choose-blocks`. The server creates, changes, builds,
 previews and deploys Pens in your own CodePen account.
 
-The published copy of this directory is the public repo
-`codepen/codepen-plugin`; the source of truth is
-`cpgo/cpengine/mcp/plugin` in CodePen's monorepo, so edit it there and copy
-it over on release.
+This repo is the plugin's only source.
 
 ## Install
 
@@ -20,11 +17,7 @@ claude plugin marketplace add codepen/codepen-plugin
 claude plugin install codepen@codepen
 ```
 
-Codex and ChatGPT (then install "CodePen" from the Plugins directory):
-
-```bash
-codex plugin marketplace add codepen/codepen-plugin
-```
+ChatGPT and Codex: install "CodePen" from the Plugins directory.
 
 Without a plugin, any MCP client connects to the server directly, then
 signs in:
@@ -52,22 +45,29 @@ hosted Claude and ChatGPT, and the key variants.
 
 ## Layout
 
-- `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`: Claude's
-  manifest and the marketplace entry.
-- `.mcp.json`: the server for Claude (`type: http`).
-- `plugin.json` and `mcp.json`: OpenAI's manifest and server declaration
-  (`type: streamable-http`). Both vendors' files are here because OpenAI's
-  conversion of a Claude plugin drops `.mcp.json`.
-- `skills/*/SKILL.md`: the shared skills.
-- The listing icon is in `.claude-plugin/`, shared by both manifests.
+Each vendor gets its own folder, because Claude's plugin directory refuses
+another tool's MCP server list that declares OAuth, which OpenAI's requires.
+
+- `.claude-plugin/marketplace.json`: the marketplace entry, pointing at
+  `claude/`.
+- `claude/`: the Claude plugin, the folder submitted to Claude's directory.
+  `.claude-plugin/plugin.json` (manifest and listing icon), `.mcp.json`
+  (`type: http`) and `skills/`.
+- `openai/`: the ChatGPT and Codex plugin, zipped for OpenAI's portal.
+  `plugin.json` (manifest, listing, review test cases), `mcp.json`
+  (`type: streamable-http`, OAuth with a Client ID Metadata Document),
+  `assets/` and `skills/`.
+- The two `skills/` folders are identical copies: change both.
 
 ## Release checklist
 
-1. Raise `version` in `.claude-plugin/plugin.json` and `plugin.json`
-   together, and `mcp.Version` plus `registry/server.json` in the server
+1. Raise `version` in `claude/.claude-plugin/plugin.json` and
+   `openai/plugin.json` together, and `mcp.Version` plus `registry/server.json` in the server
    when the tool list changed.
-2. `claude plugin validate .` passes.
-3. Copy the directory to `codepen/codepen-plugin`, commit, tag `v<version>`.
+2. `diff -r claude/skills openai/skills` prints nothing, and
+   `claude plugin validate claude` passes.
+3. Commit and tag `v<version>`. For OpenAI, zip the contents of `openai/`
+   (`cd openai && zip -r ../codepen-openai.zip .`) and upload it.
 4. `claude plugin marketplace update codepen` on a machine with it installed
    and run each skill once against production.
 5. Resubmit the listings when manifests or skills changed.

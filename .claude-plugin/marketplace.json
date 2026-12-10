@@ -9,10 +9,14 @@
   "plugins": [
     {
       "name": "codepen",
-      "source": "./",
+      "source": "./claude",
       "description": "Create, change, build, preview and deploy CodePen Pens, with skills for making a Pen, fixing a build and choosing Blocks.",
       "category": "development",
-      "tags": ["codepen", "frontend", "mcp"]
+      "tags": [
+        "codepen",
+        "frontend",
+        "mcp"
+      ]
     }
   ]
 }
