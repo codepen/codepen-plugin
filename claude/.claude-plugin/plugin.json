@@ -1,7 +1,7 @@
 {
   "name": "codepen",
   "displayName": "CodePen",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "CodePen is a service to build & host websites. Each is a Pen: create, update, preview & deploy them. This plugin connects Claude to CodePen, with skills for making a Pen, fixing a build and choosing Blocks.",
   "author": {
     "name": "CodePen",

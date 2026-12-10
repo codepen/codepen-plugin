@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "codepen",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "CodePen is a service to build & host websites. Each is a Pen: create, update, preview & deploy them. This plugin connects ChatGPT and Codex to CodePen, with skills for making a Pen, fixing a build and choosing Blocks.",
   "author": {
     "name": "CodePen",
