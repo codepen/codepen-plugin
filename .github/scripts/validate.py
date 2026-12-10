@@ -58,6 +58,17 @@ for folder, (manifest_path, mcp_path) in PLUGINS.items():
         if not re.search(r"^description: \S", front.group(1), re.M):
             errors.append(f"{file}: frontmatter description is missing")
 
+# The release checklist's rule: both plugins ship the same skills.
+def tree(folder):
+    root = pathlib.Path(folder, "skills")
+    return {str(p.relative_to(root)): p.read_bytes() for p in root.rglob("*") if p.is_file()}
+
+
+claude_skills, openai_skills = tree("claude"), tree("openai")
+for name in sorted(set(claude_skills) | set(openai_skills)):
+    if claude_skills.get(name) != openai_skills.get(name):
+        errors.append(f"skills/{name} differs between claude/ and openai/ (diff -r claude/skills openai/skills)")
+
 marketplace = load(".claude-plugin/marketplace.json")
 for plugin in marketplace.get("plugins", []):
     source = plugin.get("source", "")

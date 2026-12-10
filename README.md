@@ -78,7 +78,8 @@ Every pull request runs three checks (`.github/workflows/ci.yml`):
 
 - **Lint Typos**: spelling, with exceptions in `_typos.toml`.
 - **Validate plugins**: every JSON file parses, both plugins point at
-  `https://mcp.codepen.io/mcp`, and each skill's frontmatter names its folder.
+  `https://mcp.codepen.io/mcp`, each skill's frontmatter names its folder, and
+  `claude/skills` matches `openai/skills`.
   Run it yourself with `python3 .github/scripts/validate.py`.
 - **Version bump**: a change under `claude/` or `openai/` must raise that
   plugin's `version`, because an installed plugin only updates when its
