@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "codepen",
   "version": "0.3.1",
-  "description": "Create, change, build, preview and deploy CodePen Pens from ChatGPT and Codex, with skills for making a Pen, fixing a build and choosing Blocks.",
+  "description": "CodePen is a place to build and host websites. Each one is a Pen: create, preview and deploy it. This plugin connects ChatGPT and Codex to CodePen, with skills for making a Pen, fixing a build and choosing Blocks.",
   "author": {
     "name": "CodePen",
     "email": "support@codepen.io",
@@ -25,7 +25,7 @@
       "interface": {
         "displayName": "CodePen",
         "shortDescription": "Build and preview Pens",
-        "longDescription": "Make, change and preview CodePen Pens in the conversation: the server creates Pens from files, saves versions, builds them with CodePen's Blocks (Sass, TypeScript, Babel and more), shows the running preview, reads the console, and deploys. Everything happens in your own CodePen account.",
+        "longDescription": "CodePen is a place to build and host websites. Each one is a Pen. Make, change and preview Pens in the conversation: the server creates Pens from files, saves versions, builds them with CodePen's Blocks (Sass, TypeScript, Babel and more), shows the running preview, reads the console, and deploys. Everything happens in your own CodePen account.",
         "developerName": "CodePen",
         "category": "Developer Tools",
         "capabilities": [
