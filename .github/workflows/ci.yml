@@ -1,0 +1,50 @@
+# Checks every pull request and every push to main.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  typos:
+    name: Lint Typos
+    timeout-minutes: 10
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6.0.3
+      - name: Check repository for typos
+        uses: crate-ci/typos@v1.28.1
+        with:
+          config: _typos.toml
+
+  validate:
+    name: Validate plugins
+    timeout-minutes: 10
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6.0.3
+      - name: Check manifests, server URL and skills
+        run: python3 .github/scripts/validate.py
+
+  version_bump:
+    name: Version bump
+    if: github.event_name == 'pull_request'
+    timeout-minutes: 10
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6.0.3
+        with:
+          fetch-depth: 0
+      - name: A changed plugin raises its version
+        run: .github/scripts/check-version-bump.sh "origin/${{ github.base_ref }}"

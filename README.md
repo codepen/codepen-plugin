@@ -71,3 +71,16 @@ another tool's MCP server list that declares OAuth, which OpenAI's requires.
 4. `claude plugin marketplace update codepen` on a machine with it installed
    and run each skill once against production.
 5. Resubmit the listings when manifests or skills changed.
+
+## Checks
+
+Every pull request runs three checks (`.github/workflows/ci.yml`):
+
+- **Lint Typos**: spelling, with exceptions in `_typos.toml`.
+- **Validate plugins**: every JSON file parses, both plugins point at
+  `https://mcp.codepen.io/mcp`, and each skill's frontmatter names its folder.
+  Run it yourself with `python3 .github/scripts/validate.py`.
+- **Version bump**: a change under `claude/` or `openai/` must raise that
+  plugin's `version`, because an installed plugin only updates when its
+  version changes. Run it yourself with
+  `.github/scripts/check-version-bump.sh origin/main`.
