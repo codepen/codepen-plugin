@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "codepen",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Create, change, build, preview and deploy CodePen Pens from ChatGPT and Codex, with skills for making a Pen, fixing a build and choosing Blocks.",
   "author": {
     "name": "CodePen",
@@ -96,7 +96,10 @@
               "prompt": "Replace the CSS in https://codepen.io/someone-else/pen/abcdef with a dark theme."
             }
           ]
-        }
+        },
+        "demo_recording_url": "https://youtu.be/-Ixv78HuaYE",
+        "commerce": false,
+        "commerce_description": "CodePen does not sell products or process payments through this plugin."
       },
       "publication": {
         "release_notes": "First release: create, edit, build, preview, deploy and organize CodePen Pens from ChatGPT and Codex, with skills for making a Pen, fixing a build and choosing Blocks."
